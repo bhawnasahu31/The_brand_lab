@@ -1,0 +1,106 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px; /* 👈 ADD THIS */
+}
+body {
+  font-family: 'Inter', sans-serif;
+  background-color:whitesmoke;
+  color: black;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+.font-serif-custom {
+  font-family: 'Playfair Display', serif;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background:whitesmoke;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #e8b339, #f4c44a);
+  border-radius: 10px;
+}
+
+::selection {
+  background: #e8b339;
+  color: #0a1d3a;
+}
+
+/* 👇 ADD THIS - Force all sections to have max-width */
+section {
+  width: 100%;
+}
+
+section > div {
+  max-width: 1400px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.font-serif-custom {
+  font-family: 'Playfair Display', serif;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a1d3a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #e8b339, #f4c44a);
+  border-radius: 10px;
+}
+
+::selection {
+  background: #e8b339;
+  color: #0a1d3a;
+}
+/* Swiper Custom Pagination */
+.swiper-bullet {
+  width: 24px;
+  height: 4px;
+  background-color: #d1d5db;
+  border-radius: 9999px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: inline-block;
+}
+
+.swiper-bullet-active {
+  width: 40px;
+  background: linear-gradient(to right, #e8b339, #f4c44a);
+}
+
+.swiper-bullet:hover {
+  background-color: #e8b339;
+  opacity: 0.6;
+}
+
+/* Equal height slides */
+.swiper-slide {
+  height: auto !important;
+}
+
+.swiper-slide > div {
+  height: 100%;
+}
