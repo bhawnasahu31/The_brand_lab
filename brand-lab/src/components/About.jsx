@@ -1,11 +1,11 @@
 import { FaCheck } from 'react-icons/fa';
 
 const About = () => {
-  const stats = [
-    { number: '500+', label: 'PROJECTS' },
-    { number: '120+', label: 'CLIENTS' },
-    { number: '50+', label: 'CITIES' },
-  ];
+  // const stats = [
+  //   { number: '500+', label: 'PROJECTS' },
+  //   { number: '120+', label: 'CLIENTS' },
+  //   { number: '50+', label: 'CITIES' },
+  // ];
 
   const features = [
     'End-to-end creative & execution',
@@ -16,7 +16,7 @@ const About = () => {
   return (
     <section id="about" className="relative py-16 px-6 lg:px-16 bg-white overflow-hidden">
       
-      <div className="relative max-w-7xl mx-auto">
+      <div className="relative max-w-full mx-auto">
         
         {/* Section Header */}
         <div className="mb-12">
@@ -34,9 +34,15 @@ const About = () => {
             <div className="absolute -inset-4 border-2 border-[#e8b339]/40 rounded-3xl"></div>
             <div className="relative rounded-2xl overflow-hidden shadow-2xl">
               <img 
-                src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=800&q=80" 
+                src="/images/about.jpg"  
                 alt="The Brand Lab Office"
                 className="w-full h-[480px] object-cover"
+                onError={(e) => {
+                  console.error('❌ About image failed to load');
+                  console.error('👉 Check: http://localhost:5173/images/about.jpg');
+                  e.target.src = 'https://via.placeholder.com/600x480/0a1d3a/e8b339?text=The+Brand+Lab';
+                }}
+                onLoad={() => console.log('✅ About image loaded')}
               />
             </div>
           </div>
@@ -45,17 +51,18 @@ const About = () => {
           <div className="space-y-7">
             
             <p className="text-gray-700 text-base lg:text-lg leading-relaxed">
-              The Brand Lab is a professional advertising, branding, event 
-              management and exterior solution company. Since{' '}
-              <span className="text-[#e8b339] font-semibold">2022</span>, we have 
-              been helping businesses grow through creative advertising 
-              campaigns, branding strategies and promotional activities.
+              We are The Brand Lab. We have been providing promotion & all type of branding to clients. 
+              Since{' '}
+              <span className="text-[#e8b339] font-semibold">2022</span>, Our clients believe us for our non-
+              interrupted, efficient & trustworthy services. We design soulful, beautiful creative ads, graphic designs
+              that give mileage & response to our clients business. We transform your craziest ideas into perfect designs 
+              and printable which work for your brand.
             </p>
 
             <div className="w-full h-px bg-gradient-to-r from-[#e8b339]/50 via-[#e8b339]/20 to-transparent"></div>
 
             {/* Stats Grid */}
-            <div className="grid grid-cols-3 gap-6">
+            {/* <div className="grid grid-cols-3 gap-6">
               {stats.map((stat, index) => (
                 <div key={index} className="relative">
                   <h3 className="font-serif-custom text-4xl md:text-5xl font-bold text-[#e8b339] mb-2">
@@ -66,7 +73,7 @@ const About = () => {
                   </p>
                 </div>
               ))}
-            </div>
+            </div> */}
 
             {/* Features List */}
             <div className="space-y-3 pt-3">

@@ -61,7 +61,7 @@ const Navbar = () => {
             : 'bg-gradient-to-b from-black/60 via-black/30 to-transparent'
         }`}
       >
-        <nav className="max-w-7xl mx-auto px-2 sm:px-4 lg:px-8 h-20">
+        <nav className="max-w-full mx-auto px-2 sm:px-4 lg:px-8 h-20">
           <div className="flex items-center justify-between h-full relative">
 
             {/* Logo */}

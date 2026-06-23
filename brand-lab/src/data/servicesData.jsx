@@ -1,46 +1,48 @@
+// src/data/servicesData.js
+
 export const servicesData = {
   'acp-elevation': {
     label: 'EXTERIOR & INTERIOR',
     title: 'ACP',
     titleAccent: 'Elevations',
     tagline: 'Aluminium composite facades engineered for landmark visibility.',
-    description: 'Transform your building exteriors and interiors with premium ACP cladding, glass glazing, and complete fit-out solutions. We deliver weather-resistant, modern facades that make architectural statements.',
-    mainImage: 'https://images.unsplash.com/photo-1486325212027-8081e485255e?w=1200&q=80',
+    description: 'Transform your building exteriors and interiors with premium ACP cladding, glass glazing, and complete fit-out solutions.',
+    mainImage: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1200&q=80',
     subServices: [
       { 
         title: 'Exterior Work', 
         desc: 'Complete exterior facade solutions with premium finishes and weather-resistant materials.',
-        image: 'https://images.unsplash.com/photo-1486325212027-8081e485255e?w=800&q=80'
+        image: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800&q=80'
       },
       { 
         title: 'ACP Cladding', 
         desc: 'Aluminium Composite Panel cladding for modern, durable building facades.',
-        image: 'https://images.unsplash.com/photo-1545158539-fb4e5b7e8e4f?w=800&q=80'
+        image: 'https://images.unsplash.com/photo-1487958449943-2429e8be8625?w=800&q=80'
       },
       { 
         title: 'Glass Glazing', 
         desc: 'Premium glass glazing solutions for commercial and residential buildings.',
-        image: 'https://images.unsplash.com/photo-1565008447742-97f6f38c985c?w=800&q=80'
+        image: 'https://images.unsplash.com/photo-1460472178825-e5240623afd5?w=800&q=80'
       },
       { 
         title: 'Louvers', 
         desc: 'Aluminium and metal louvers for ventilation, privacy, and aesthetic appeal.',
-        image: 'https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=800&q=80'
+        image: 'https://images.unsplash.com/photo-1517502884422-41eaead166d4?w=800&q=80'
       },
       { 
         title: 'Interior Work', 
         desc: 'Complete interior fit-outs with modern designs and quality craftsmanship.',
-        image: 'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=800&q=80'
+        image: 'https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=800&q=80'
       },
       { 
         title: 'PVC Work', 
         desc: 'Durable PVC paneling and ceiling solutions for interior spaces.',
-        image: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=800&q=80'
+        image: 'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=800&q=80'
       },
       { 
         title: 'Wallpaper', 
         desc: 'Designer wallpapers and wall coverings for residential and commercial spaces.',
-        image: 'https://images.unsplash.com/photo-1620626011761-996317b8d101?w=800&q=80'
+        image: 'https://images.unsplash.com/photo-1513519245088-0e12902e5a38?w=800&q=80'
       },
     ],
     features: ['Weather Resistant', 'Modern Design', 'Long Lasting', 'Premium Quality', 'Expert Installation']
@@ -51,18 +53,18 @@ export const servicesData = {
     title: 'Outdoor',
     titleAccent: 'Advertising',
     tagline: 'Dominate the streets, highways and skylines.',
-    description: 'Maximize brand visibility with our comprehensive outdoor advertising solutions. From massive hoardings to dynamic LED screens and mobile branding, we ensure your message reaches the masses.',
-    mainImage: 'https://images.unsplash.com/photo-1567446537708-ac4aa75c9c28?w=1200&q=80',
+    description: 'Maximize brand visibility with our comprehensive outdoor advertising solutions.',
+    mainImage: 'https://images.unsplash.com/photo-1542744095-291d1f67b221?w=1200&q=80',
     subServices: [
       { 
         title: 'Hoardings', 
         desc: 'Large-scale outdoor hoardings at prime locations for maximum brand visibility.',
-        image: 'https://images.unsplash.com/photo-1567446537708-ac4aa75c9c28?w=800&q=80'
+        image: 'https://images.unsplash.com/photo-1542744095-291d1f67b221?w=800&q=80'
       },
       { 
         title: 'LED Screens', 
         desc: 'Dynamic digital LED screens at high-traffic locations for impactful advertising.',
-        image: 'https://images.unsplash.com/photo-1556761175-b413da4baf72?w=800&q=80'
+        image: 'https://images.unsplash.com/photo-1493236272739-ef7f5e83b85f?w=800&q=80'
       },
       { 
         title: 'LED Vans', 
@@ -72,7 +74,7 @@ export const servicesData = {
       { 
         title: 'Look Walker', 
         desc: 'Eye-catching look walker advertising for street-level brand engagement.',
-        image: 'https://images.unsplash.com/photo-1542838132-92c53300491e?w=800&q=80'
+        image: 'https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=800&q=80'
       },
       { 
         title: 'Railway Station TV Screens', 
@@ -88,8 +90,8 @@ export const servicesData = {
     title: 'Transit',
     titleAccent: 'Media',
     tagline: 'Reach your audience on the move across all transport modes.',
-    description: 'Transform vehicles into moving billboards with our comprehensive transit media solutions. From buses and trains to autos and e-rickshaws, we ensure your brand travels with your audience.',
-    mainImage: 'https://images.unsplash.com/photo-1581262208435-41726149a759?w=1200&q=80',
+    description: 'Transform vehicles into moving billboards with our comprehensive transit media solutions.',
+    mainImage: 'https://images.unsplash.com/photo-1570125909232-eb263c188f7e?w=1200&q=80',
     subServices: [
       { 
         title: 'Bus Branding', 
@@ -109,17 +111,17 @@ export const servicesData = {
       { 
         title: 'Taxi Branding', 
         desc: 'Eye-catching taxi wraps that move your brand through busy city streets.',
-        image: 'https://images.unsplash.com/photo-1559816208-d23e7e2c9f9c?w=800&q=80'
+        image: 'https://images.unsplash.com/photo-1559829604-549c5c1306d7?w=800&q=80'
       },
       { 
         title: 'Stepney Branding', 
         desc: 'Cost-effective stepney cover advertising for high-frequency exposure.',
-        image: 'https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800&q=80'
+        image: 'https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=800&q=80'
       },
       { 
         title: 'E-Rickshaw Branding', 
         desc: 'Tap into local markets with branded e-rickshaws covering residential areas.',
-        image: 'https://images.unsplash.com/photo-1567671925781-3b27a4d8e0e1?w=800&q=80'
+        image: 'https://images.unsplash.com/photo-1605338803155-8e7f0bf2e3da?w=800&q=80'
       },
       { 
         title: 'Auto Branding', 
@@ -135,13 +137,13 @@ export const servicesData = {
     title: 'Signage',
     titleAccent: 'Work',
     tagline: 'Illuminated brand identity that stands out.',
-    description: 'Create memorable brand identities with our premium signage solutions. From LED letters to neon signs and corporate signage, we craft visibility that defines your brand presence.',
-    mainImage: 'https://images.unsplash.com/photo-1611162616305-c69b3fa7fbe0?w=1200&q=80',
+    description: 'Create memorable brand identities with our premium signage solutions.',
+    mainImage: 'https://images.unsplash.com/photo-1545194445-dddb8f4487c6?w=1200&q=80',
     subServices: [
       { 
         title: 'LED Letters', 
         desc: 'Eye-catching LED letter signage with vibrant illumination for maximum brand visibility.',
-        image: 'https://images.unsplash.com/photo-1567446537708-ac4aa75c9c28?w=800&q=80'
+        image: 'https://images.unsplash.com/photo-1565008447742-97f6f38c985c?w=800&q=80'
       },
       { 
         title: 'Glow Sign Board', 
@@ -151,12 +153,12 @@ export const servicesData = {
       { 
         title: 'ACP Acrylic Board', 
         desc: 'Modern ACP and acrylic boards with sleek finish for corporate environments.',
-        image: 'https://images.unsplash.com/photo-1545158539-fb4e5b7e8e4f?w=800&q=80'
+        image: 'https://images.unsplash.com/photo-1497366216548-37526070297c?w=800&q=80'
       },
       { 
         title: 'SS Letters', 
         desc: 'Premium stainless steel letters offering durability and a sophisticated look.',
-        image: 'https://images.unsplash.com/photo-1497366216548-37526070297c?w=800&q=80'
+        image: 'https://images.unsplash.com/photo-1611532736632-fcec88e9c9c8?w=800&q=80'
       },
       { 
         title: 'Neon Sign Board', 
@@ -192,13 +194,13 @@ export const servicesData = {
     title: 'Printing',
     titleAccent: 'Solutions',
     tagline: 'Premium printing for every need.',
-    description: 'From business cards to large format catalogues, we deliver crisp, vibrant printing solutions for all your marketing and branding needs with attention to every detail.',
+    description: 'From business cards to large format catalogues, we deliver crisp, vibrant printing solutions.',
     mainImage: 'https://images.unsplash.com/photo-1601225998165-c11ac5b0e6b8?w=1200&q=80',
     subServices: [
       { 
         title: 'T-Shirt Printing', 
         desc: 'Custom t-shirt printing for events, branding, and personal merchandise.',
-        image: 'https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=800&q=80'
+        image: 'https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=800&q=80'
       },
       { 
         title: 'Booklet Printing', 
@@ -249,7 +251,7 @@ export const servicesData = {
     title: 'Newspaper',
     titleAccent: 'Advertising',
     tagline: 'Reach millions through trusted print media.',
-    description: 'Connect with diverse audiences through strategic newspaper advertising. From display ads to classifieds and political campaigns, we offer comprehensive newspaper advertising solutions across regional and national publications.',
+    description: 'Connect with diverse audiences through strategic newspaper advertising.',
     mainImage: 'https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=1200&q=80',
     subServices: [
       { 
@@ -297,18 +299,18 @@ export const servicesData = {
     title: 'Radio',
     titleAccent: 'Ads',
     tagline: 'Audience engagement with creative radio campaigns.',
-    description: 'Capture audiences with strategic radio advertising that builds brand recall through audio storytelling. Our radio campaigns deliver extensive reach, audience engagement, and creative solutions that resonate with listeners.',
-    mainImage: 'https://images.unsplash.com/photo-1593697821028-7cc59cfd7399?w=1200&q=80',
+    description: 'Capture audiences with strategic radio advertising that builds brand recall.',
+    mainImage: 'https://images.unsplash.com/photo-1487180144351-b8472da7d491?w=1200&q=80',
     subServices: [
       { 
         title: 'Extensive Reach', 
         desc: 'Radio reaches vast audiences across geographies, ensuring your message gets heard by millions daily.',
-        image: 'https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800&q=80'
+        image: 'https://images.unsplash.com/photo-1487180144351-b8472da7d491?w=800&q=80'
       },
       { 
         title: 'Audience Engagement', 
         desc: 'Engaging radio campaigns that captivate listeners and create lasting brand impressions.',
-        image: 'https://images.unsplash.com/photo-1487180144351-b8472da7d491?w=800&q=80'
+        image: 'https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800&q=80'
       },
       { 
         title: 'Brand Association', 
@@ -317,18 +319,18 @@ export const servicesData = {
       },
       { 
         title: 'Targeted Marketing', 
-        desc: 'Reach specific demographics through carefully selected time slots and station partnerships.',
+        desc: 'Reach specific demographics through carefully selected time slots.',
         image: 'https://images.unsplash.com/photo-1485579149621-3123dd979885?w=800&q=80'
       },
       { 
         title: 'Creative Solutions', 
         desc: 'Innovative audio advertising with jingles, RJ mentions, and creative storytelling.',
-        image: 'https://images.unsplash.com/photo-1593697821028-7cc59cfd7399?w=800&q=80'
+        image: 'https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=800&q=80'
       },
       { 
         title: 'Cost Effective', 
         desc: 'Affordable advertising solution with high ROI compared to other traditional media.',
-        image: 'https://images.unsplash.com/photo-1614149162883-504ce4d13909?w=800&q=80'
+        image: 'https://images.unsplash.com/photo-1483393458019-411bc6bd104e?w=800&q=80'
       },
     ],
     features: ['FM Channels', 'AM Channels', 'Custom Jingles', 'RJ Mentions', 'Sponsorships', 'Pan-India Reach']
@@ -339,7 +341,7 @@ export const servicesData = {
     title: 'Electronic',
     titleAccent: 'Media',
     tagline: 'Television, LED screens and digital displays.',
-    description: 'Maximize brand exposure through television commercials, LED screens and digital broadcast media. Reach millions of viewers with high-impact visual advertising.',
+    description: 'Maximize brand exposure through television commercials, LED screens and digital broadcast media.',
     mainImage: 'https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?w=1200&q=80',
     subServices: [
       { 
@@ -350,7 +352,7 @@ export const servicesData = {
       { 
         title: 'LED Screens', 
         desc: 'Dynamic LED screen advertising at prime locations and high-traffic venues.',
-        image: 'https://images.unsplash.com/photo-1556761175-b413da4baf72?w=800&q=80'
+        image: 'https://images.unsplash.com/photo-1493236272739-ef7f5e83b85f?w=800&q=80'
       },
       { 
         title: 'Digital Displays', 
@@ -360,7 +362,7 @@ export const servicesData = {
       { 
         title: 'Commercial Ads', 
         desc: 'Professional commercial advertising production and broadcasting services.',
-        image: 'https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=800&q=80'
+        image: 'https://images.unsplash.com/photo-1485846234645-a62644f84728?w=800&q=80'
       },
     ],
     features: ['National Channels', 'Regional Channels', 'Prime Time Slots', 'HD Quality', 'Wide Audience']
@@ -371,32 +373,32 @@ export const servicesData = {
     title: 'Airport',
     titleAccent: 'Branding',
     tagline: 'Luxury premium brand placements at Raipur Airport.',
-    description: 'Position your brand among premium audiences with strategic airport branding solutions. Reach high-value travelers and business executives at every touchpoint.',
+    description: 'Position your brand among premium audiences with strategic airport branding solutions.',
     mainImage: 'https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=1200&q=80',
     subServices: [
       { 
         title: 'TROLLEY Branding', 
-        desc: 'Premium brand placements at arrival areas to welcome travelers.',
-        image: 'https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=800&q=80'
+        desc: 'Premium brand placements on airport luggage trolleys.',
+        image: 'https://images.unsplash.com/photo-1530521954074-e64f6810b32d?w=800&q=80'
       },
       { 
         title: 'LED SCREEN Branding', 
-        desc: 'Strategic advertising at departure zones reaching travelers during waiting time.',
+        desc: 'Strategic LED screen advertising at airport terminals.',
         image: 'https://images.unsplash.com/photo-1569154941061-e231b4725ef1?w=800&q=80'
       },
       { 
         title: 'HOARDING BRANDING', 
-        desc: 'Captive audience advertising at baggage claim areas with high dwell time.',
+        desc: 'Premium hoarding placements at airport entry and exit points.',
         image: 'https://images.unsplash.com/photo-1542296332-2e4473faf563?w=800&q=80'
       },
       { 
         title: 'AIRPORT LUGGAGE', 
-        desc: 'Mobile brand exposure through luggage trolleys across the airport.',
-        image: 'https://images.unsplash.com/photo-1530521954074-e64f6810b32d?w=800&q=80'
+        desc: 'Mobile brand exposure through luggage advertising at airports.',
+        image: 'https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=800&q=80'
       },
       { 
         title: 'STANDEE Branding', 
-        desc: 'Large-scale wall wraps creating immersive brand experiences.',
+        desc: 'Large-scale standee placements creating immersive brand experiences.',
         image: 'https://images.unsplash.com/photo-1583500178690-f7eb751a30d9?w=800&q=80'
       },
     ],
@@ -408,7 +410,7 @@ export const servicesData = {
     title: 'Mall',
     titleAccent: 'Branding',
     tagline: 'High-footfall in-mall visibility.',
-    description: 'Engage shoppers at the point of purchase with strategic mall branding and visibility solutions. Convert footfall into customers with impactful in-mall advertising.',
+    description: 'Engage shoppers at the point of purchase with strategic mall branding solutions.',
     mainImage: 'https://images.unsplash.com/photo-1519567241046-7f570eee3ce6?w=1200&q=80',
     subServices: [
       { 
@@ -445,7 +447,7 @@ export const servicesData = {
     title: 'Event',
     titleAccent: 'Management',
     tagline: 'Corporate events, product launches and exhibitions.',
-    description: 'Create unforgettable brand experiences through expertly managed corporate and promotional events. From conception to execution, we handle every detail flawlessly.',
+    description: 'Create unforgettable brand experiences through expertly managed events.',
     mainImage: 'https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=1200&q=80',
     subServices: [
       { 
@@ -455,26 +457,26 @@ export const servicesData = {
       },
       { 
         title: 'Private Events', 
-        desc: 'Spectacular product launch events that create buzz and brand recall.',
-        image: 'https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=800&q=80'
+        desc: 'Spectacular private events that create buzz and brand recall.',
+        image: 'https://images.unsplash.com/photo-1530023367847-a683933f4172?w=800&q=80'
       },
       { 
         title: 'Photography Services', 
-        desc: 'Engaging road show campaigns that take your brand to target audiences.',
-        image: 'https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=800&q=80'
+        desc: 'Professional photography for events, products, and brand campaigns.',
+        image: 'https://images.unsplash.com/photo-1452587925148-ce544e77e70d?w=800&q=80'
       },
       { 
-        title: 'Videography services', 
-        desc: 'Complete exhibition design, setup, and management for trade shows.',
-        image: 'https://images.unsplash.com/photo-1591115765373-5207764f72e7?w=800&q=80'
+        title: 'Videography Services', 
+        desc: 'Cinematic videography services to capture every memorable moment.',
+        image: 'https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?w=800&q=80'
       },
       { 
         title: 'Wedding Planners', 
-        desc: 'Large-scale conference management with audio-visual and logistics support.',
-        image: 'https://images.unsplash.com/photo-1517048676732-d65bc937f952?w=800&q=80'
+        desc: 'Complete wedding planning and management for your special day.',
+        image: 'https://images.unsplash.com/photo-1519741497674-611481863552?w=800&q=80'
       },
       { 
-        title: 'floting Events', 
+        title: 'Floating Events', 
         desc: 'Creative brand activation events that engage audiences and drive action.',
         image: 'https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=800&q=80'
       },
@@ -487,7 +489,7 @@ export const servicesData = {
     title: 'Digital',
     titleAccent: 'Marketing',
     tagline: 'SEO, social, Google & Meta ads.',
-    description: 'Grow your online presence with data-driven digital marketing strategies that deliver measurable results. From SEO to paid ads, we cover the complete digital spectrum.',
+    description: 'Grow your online presence with data-driven digital marketing strategies.',
     mainImage: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1200&q=80',
     subServices: [
       { 
@@ -498,7 +500,7 @@ export const servicesData = {
       { 
         title: 'Social Media Marketing', 
         desc: 'Strategic social media management across Instagram, Facebook, and LinkedIn.',
-        image: 'https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=800&q=80'
+        image: 'https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?w=800&q=80'
       },
       { 
         title: 'Google Ads', 
@@ -507,8 +509,8 @@ export const servicesData = {
       },
       { 
         title: 'Email Marketing', 
-        desc: 'Facebook and Instagram ad campaigns to reach your ideal audience.',
-        image: 'https://images.unsplash.com/photo-1611162616475-46b635cb6868?w=800&q=80'
+        desc: 'Targeted email campaigns to nurture leads and drive customer engagement.',
+        image: 'https://images.unsplash.com/photo-1596526131083-e8c633c948d2?w=800&q=80'
       },
       { 
         title: 'Content Marketing', 
@@ -516,9 +518,9 @@ export const servicesData = {
         image: 'https://images.unsplash.com/photo-1542435503-956c469947f6?w=800&q=80'
       },
       { 
-        title: 'Website enhancement', 
-        desc: 'Strategic lead generation campaigns that convert prospects into customers.',
-        image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&q=80'
+        title: 'Website Enhancement', 
+        desc: 'Modern website design and optimization for better user experience.',
+        image: 'https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=800&q=80'
       },
     ],
     features: ['Data-Driven', 'ROI Focused', 'Multi-Platform', 'Analytics Reports', 'Expert Team']
@@ -529,7 +531,7 @@ export const servicesData = {
     title: 'Other Customize',
     titleAccent: 'Work',
     tagline: 'Bespoke creative solutions designed for your unique vision.',
-    description: 'Have a unique requirement that doesn\'t fit standard categories? We specialize in crafting custom advertising, branding, and creative solutions tailored exactly to your business needs. From concept to execution, we bring your vision to life.',
+    description: 'Custom advertising, branding, and creative solutions tailored exactly to your business needs.',
     mainImage: 'https://images.unsplash.com/photo-1558655146-9f40138edfeb?w=1200&q=80',
     subServices: [
       { 
@@ -554,8 +556,8 @@ export const servicesData = {
       },
       { 
         title: 'Creative Consultation', 
-        desc: 'Expert consultation to bring your creative vision to life with strategic planning.',
-        image: 'https://images.unsplash.com/photo-1542626991-cbc4e32524cc?w=800&q=80'
+        desc: 'Expert consultation to bring your creative vision to life.',
+        image: 'https://images.unsplash.com/photo-1552581234-26160f608093?w=800&q=80'
       },
       { 
         title: 'End-to-End Execution', 

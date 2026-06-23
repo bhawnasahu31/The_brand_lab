@@ -5,9 +5,9 @@ import { useParams, Link } from 'react-router-dom';
 import { FaArrowLeft, FaArrowRight, FaCogs } from 'react-icons/fa';
 import { servicesData } from '../data/servicesData';
 import { publicAPI } from '../services/api';
+import { SERVICE_IMAGES, getServiceImage } from '../data/serviceImages';  // ✅ IMPORT
 
-const FALLBACK_IMAGE =
-  'https://images.unsplash.com/photo-1558655146-9f40138edfeb?w=1200&q=80';
+const FALLBACK_IMAGE = 'https://images.unsplash.com/photo-1558655146-9f40138edfeb?w=1200&q=80';
 
 const toSlug = (title = '') =>
   title.trim().toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/-+$/, '');
@@ -29,12 +29,10 @@ const ServiceDetail = () => {
           publicAPI.getServices(),
         ]);
 
-        // Static service ke projects
         if (projectsRes.data && staticService) {
           setProjects(projectsRes.data.filter((p) => p.service === serviceId));
         }
 
-        // Custom service find by slug
         if (servicesRes.data && !staticService) {
           const found = servicesRes.data.find(
             (item) => toSlug(item.title) === serviceId && item.is_active !== false
@@ -73,9 +71,13 @@ const ServiceDetail = () => {
     );
   }
 
-  // Build service object
+  // ✅ Build service object - IMAGE OVERRIDE
   const service = staticService
-    ? staticService
+    ? {
+        ...staticService,
+        // ⭐ Services.jsx wali same image use karo (servicesData wali ignore)
+        mainImage: getServiceImage(serviceId),
+      }
     : {
         label: 'CUSTOM SERVICE',
         title: customService.title,
@@ -86,10 +88,8 @@ const ServiceDetail = () => {
         subServices: [],
       };
 
-  // ✅ Dashboard projects FIRST, then static subServices
   const allOfferings = staticService
     ? [
-        // Dashboard projects FRONT me
         ...projects.map((project) => ({
           title: project.title,
           desc: project.description,
@@ -98,7 +98,6 @@ const ServiceDetail = () => {
           year: project.year,
           isProject: true,
         })),
-        // Static subServices baad me
         ...(service.subServices || []),
       ]
     : customService.image_url
@@ -120,10 +119,6 @@ const ServiceDetail = () => {
         <div className="absolute top-0 right-0 w-72 h-72 bg-[#e8b339] rounded-full blur-3xl opacity-10"></div>
 
         <div className="relative max-w-6xl mx-auto">
-          {/* <Link to="/" className="inline-flex items-center gap-2 text-[#e8b339] hover:text-[#f4c44a] mb-6 transition-colors text-sm">
-            <FaArrowLeft className="text-xs" /> Back to Services
-          </Link> */}
-
           <div className="grid lg:grid-cols-2 gap-8 items-center">
             <div>
               <p className="text-[#e8b339] text-xs font-semibold tracking-[0.4em] mb-3">
@@ -147,13 +142,17 @@ const ServiceDetail = () => {
               </Link>
             </div>
 
+            {/* ✅ HERO IMAGE - ab Services.jsx wali image use hogi */}
             <div className="relative">
               <div className="absolute -inset-3 border-2 border-[#e8b339]/40 rounded-2xl"></div>
               <div className="relative rounded-2xl overflow-hidden shadow-2xl">
                 <img
-                  src={service.mainImage || FALLBACK_IMAGE}
+                  src={service.mainImage}
                   alt={service.title}
                   className="w-full h-[350px] md:h-[400px] object-cover"
+                  onError={(e) => {
+                    e.target.src = FALLBACK_IMAGE;
+                  }}
                 />
               </div>
             </div>
@@ -179,11 +178,12 @@ const ServiceDetail = () => {
                   className={`group bg-white rounded-xl overflow-hidden shadow-md hover:shadow-xl hover:-translate-y-1 transition-all duration-500 border
                     ${item.isProject ? 'border-[#e8b339]/40 ring-2 ring-[#e8b339]/20' : 'border-gray-100'}`}>
 
-                  {/* Image */}
                   <div className="relative h-40 overflow-hidden bg-gray-100">
                     {item.image ? (
                       <img src={item.image} alt={item.title}
-                        className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
+                        className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                        onError={(e) => { e.target.src = FALLBACK_IMAGE; }}
+                      />
                     ) : (
                       <div className="w-full h-full flex items-center justify-center bg-gradient-to-br from-gray-100 to-gray-200">
                         <FaCogs className="text-gray-300 text-3xl" />
@@ -200,7 +200,6 @@ const ServiceDetail = () => {
                     )}
                   </div>
 
-                  {/* Content */}
                   <div className="p-4">
                     <h3 className="font-serif-custom text-base font-bold text-[#0a1d3a] mb-2 group-hover:text-[#e8b339] transition-colors">
                       {item.title}
@@ -224,7 +223,6 @@ const ServiceDetail = () => {
         </section>
       )}
 
-      {/* Custom service - no image, no offerings */}
       {!staticService && allOfferings.length === 0 && (
         <section className="py-16 px-6 lg:px-16 bg-gray-50">
           <div className="max-w-4xl mx-auto text-center">

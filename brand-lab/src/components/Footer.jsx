@@ -29,7 +29,7 @@ const Footer = () => {
       
       <div className="absolute top-0 left-1/2 -translate-x-1/2 w-96 h-96 bg-[#e8b339] rounded-full blur-3xl opacity-5"></div>
 
-      <div className="relative max-w-7xl mx-auto px-6 lg:px-16 py-10">
+      <div className="relative max-w-full mx-auto px-6 lg:px-16 py-10">
         
         {/* Main Footer */}
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-6">

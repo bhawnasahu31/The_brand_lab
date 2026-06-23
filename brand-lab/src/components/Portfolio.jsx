@@ -57,7 +57,7 @@ const Portfolio = () => {
     <section id="portfolio" className="relative py-16 px-6 lg:px-16 bg-white overflow-hidden">
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-[#e8b339] rounded-full blur-3xl opacity-5"></div>
 
-      <div className="relative max-w-7xl mx-auto">
+      <div className="relative max-w-full mx-auto">
         
         {/* Header - LEFT ALIGNED */}
         <div className="mb-10">
